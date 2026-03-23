@@ -1,0 +1,37 @@
+# AI Employee Watcher Dependencies
+# Install with: pip install -r requirements.txt
+
+# Base watchers use only Python standard library:
+# - pathlib
+# - logging
+# - shutil
+# - hashlib
+# - datetime
+# - abc (abstract base classes)
+
+# Gmail Watcher
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.0
+google-auth-oauthlib>=1.0.0
+
+# WhatsApp Watcher (Playwright-based)
+playwright>=1.40.0
+
+# Optional: For more advanced file watching (real-time instead of polling)
+# watchdog>=3.0.0
+
+# LinkedIn posting (for auto-post feature)
+requests>=2.31.0
+
+# Twitter/X posting (Gold Tier)
+tweepy>=4.14.0
+
+# Facebook/Instagram posting (Gold Tier)
+# (uses requests, already included)
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Gold Tier: Additional dependencies
+# None - all Gold Tier features use standard library or above packages
+

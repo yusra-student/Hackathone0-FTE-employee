@@ -1,0 +1,35 @@
+# AI Employee Vault .gitignore
+
+# Sensitive data - never commit
+Logs/
+Accounting/
+Needs_Action/
+Done/
+Pending_Approval/
+Approved/
+Rejected/
+Inbox/
+Plans/
+In_Progress/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment variables
+.env
+.env.local

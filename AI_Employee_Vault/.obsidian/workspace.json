@@ -1,0 +1,212 @@
+{
+  "main": {
+    "id": "63a3ede59e44f9c2",
+    "type": "split",
+    "children": [
+      {
+        "id": "c2984a1fb8d03723",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a4127b4bb1c2eab8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Done.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Done"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0f377de2831aaab1",
+    "type": "split",
+    "children": [
+      {
+        "id": "ef138773ecbaf1a0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9a2aec540589d52d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a16d64bd455613fc",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0cf9918cfb1cde4f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b692c4ee6bd80b5a",
+    "type": "split",
+    "children": [
+      {
+        "id": "da1ac8234675a834",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5ccf2f3a8e2ae47c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Done.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Done"
+            }
+          },
+          {
+            "id": "14c4745c2630429f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Done.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Done"
+            }
+          },
+          {
+            "id": "1e5607ac09da418e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4ae25453bef7b72f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "e8489e95fc716743",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Done.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Done"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "9a2aec540589d52d",
+  "lastOpenFiles": [
+    "Plans/PLAN_20260316_XYZ_onboarding.md",
+    "Needs_Action/FILE_20260316_141900_3f9b91cb_client_onboarding.md",
+    "Needs_Action/FILE_client_onboarding.txt",
+    "Inbox/client_onboarding.txt",
+    "Logs/orchestrator_20260316.log",
+    "orchestrator.py",
+    "Done/FILE_invoice_task.txt",
+    "Done/FILE_20260316_140241_5cfad951_invoice_task.md",
+    "Pending_Approval/PAYMENT_ABC_Corp_INV-2026-001.md",
+    "Plans/PLAN_20260316_invoice_ABC.md",
+    "Needs_Action/FILE_20260316_140241_5cfad951_invoice_task.md",
+    "Needs_Action/FILE_invoice_task.txt",
+    "Inbox/invoice_task.txt",
+    "test_qwen_integration.py",
+    "Dashboard.md",
+    "Done.md",
+    "Plans/PLAN_20260316_test_task.md",
+    "Done/FILE_20260316_092618_4d26cf9c_test_task.md",
+    "README.md",
+    "Needs_Action/FILE_20260316_092618_4d26cf9c_test_task.md",
+    "Done/FILE_test_task.txt",
+    "Business_Goals.md",
+    "Company_Handbook.md"
+  ]
+}
